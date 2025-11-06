@@ -1,0 +1,2 @@
+# Python dependencies for timetable generation
+ortools>=9.9.3963
